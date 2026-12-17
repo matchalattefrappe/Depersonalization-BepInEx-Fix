@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants>$(DefineConstants);NET_CORE</DefineConstants>
+    <NoWarn>$(NoWarn);CS0618;CS1591;CS0649;CS0169;CS0414;SYSLIB0003;CS8632</NoWarn>
+    <UseAppHost>false</UseAppHost><GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="Program.cs" /><Compile Include="../cecil/rocks/Mono.Cecil.Rocks/MethodBodyRocks.cs" />
+    <Compile Include="../cecil/Mono/**/*.cs;../cecil/Mono.Cecil/**/*.cs;../cecil/Mono.Cecil.Cil/**/*.cs;../cecil/Mono.Cecil.Metadata/**/*.cs;../cecil/Mono.Cecil.PE/**/*.cs;../cecil/Mono.Collections.Generic/**/*.cs;../cecil/Mono.Security.Cryptography/**/*.cs" />
+  </ItemGroup>
+</Project>

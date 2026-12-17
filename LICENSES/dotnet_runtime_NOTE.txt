@@ -1,0 +1,3 @@
+The dotnet folder contains the .NET 6 runtime shipped with BepInEx 6 IL2CPP builds.
+.NET is licensed under the MIT license: https://github.com/dotnet/runtime/blob/main/LICENSE.TXT
+Doorstop (winhttp.dll, doorstop_config.ini) is part of BepInEx: https://github.com/NeighTools/UnityDoorstop (LGPL-2.1)
